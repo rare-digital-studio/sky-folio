@@ -1,0 +1,845 @@
+:root {
+  color-scheme: dark;
+  --ink: #f3ead4;
+  --muted: #b7ad98;
+  --green: #d4af62;
+  --lime: #d4af62;
+  --paper: #0b0b0b;
+  --line: #393326;
+}
+
+body {
+  color: #f3ead4;
+  background: #0b0b0b;
+}
+
+.topbar,
+.footer,
+.featureband,
+.locationband {
+  background: #050505;
+  color: #f3ead4;
+}
+
+.topbar,
+.footer {
+  border-color: #393326;
+}
+
+.header {
+  background: rgba(10, 10, 10, .96);
+  border-color: #393326;
+}
+
+.topinner,
+.topinner a,
+.topbook,
+.eyebrow span,
+.sigline,
+.featuregrid .eyebrow,
+.locationhead .eyebrow,
+.locationcard .locno,
+.footer h4 {
+  color: #e2c47e;
+}
+
+.brand,
+.nav > a:not(.btn),
+.navdrop > button,
+.mobiletoggle,
+.aboutcopy h2,
+.sectionhead h2,
+.featuregrid h2,
+.locationhead h2,
+.ctainner h2,
+.detailgrid h2,
+.contactgrid h2,
+.appointmentgrid h2,
+.hero h1,
+.pagehero h1,
+.faqitem button,
+.article h2,
+.article h3,
+.treatmentcard h3,
+.processcard h3,
+.doctorcard h3,
+.blogbody h3,
+.locationcard h3,
+.appointmentform label,
+.formhead h3,
+.success h3 {
+  color: #f0d48d;
+}
+
+.nav > a.active,
+.nav > a:hover,
+.navdrop > button:hover,
+.eyebrow,
+.eyebrow span,
+.hero h1 em,
+.aboutcopy h2 em,
+.featuregrid h2 em,
+.locationhead h2 em,
+.ctainner h2 em,
+.detailgrid h2 em,
+.textlink,
+.underlink,
+.trustgrid b,
+.treatmenticon,
+.cardlink,
+.advitem > svg,
+.checklist svg,
+.contactitem > svg,
+.appointmentnote > svg,
+.promisecard svg,
+.breadcrumbs a,
+.faqitem button span:last-child,
+.success > svg {
+  color: #d4af62;
+}
+
+.eyebrow span,
+.sigline {
+  background: #d4af62;
+}
+
+.underlink {
+  border-color: #8d7442;
+}
+
+.rating span,
+.stars,
+.verticalnote {
+  color: #d4af62;
+}
+
+.avatars span,
+.reviewauthor > span {
+  color: #111;
+}
+
+.reviewcard > p {
+  color: #e4dcc9;
+}
+
+.galleryitem {
+  background: #151515;
+}
+
+.nav > a:not(.btn),
+.navdrop > button,
+.brand small,
+.hero h1,
+.pagehero h1,
+.aboutcopy h2,
+.sectionhead h2,
+.detailgrid h2,
+.contactgrid h2,
+.appointmentgrid h2 {
+  color: #f0d48d;
+}
+
+.dropdown,
+.nav,
+.nav.open,
+.treatmentssection,
+.trustbar,
+.process,
+.testimonialband,
+.pagehero,
+.softbg,
+.related,
+.contactcards .locationcard,
+.ctasection {
+  background: #15130f;
+}
+
+.dropdown {
+  border-color: #393326;
+}
+
+.dropdown a:hover {
+  background: #282216;
+}
+
+.treatmentcard,
+.processcard,
+.reviewcard,
+.blogcard,
+.promisecard,
+.appointmentform,
+.imagebadge {
+  color: #f3ead4;
+  background: #151515;
+  border-color: #393326;
+}
+
+.treatmentcard:hover {
+  border-color: #d4af62;
+  box-shadow: 0 16px 36px #0009;
+}
+
+.heroimage:before,
+.aboutvisual:after,
+.badgeicon,
+.avatars span,
+.trustbar,
+.roundstamp,
+.processicon,
+.doctorphoto,
+.doctorphoto span,
+.reviewauthor > span,
+.blogimg {
+  background-color: #282216;
+}
+
+.roundstamp,
+.advquote,
+.ctasection,
+.imagecaption {
+  color: #111;
+  background: #d4af62;
+}
+
+.blogimg:before {
+  background: linear-gradient(140deg, #705b31, #c19a4b);
+}
+
+.blogimg2:before {
+  background: linear-gradient(140deg, #8b7442, #493d25);
+}
+
+.blogimg3:before {
+  background: linear-gradient(140deg, #b4914d, #685630);
+}
+
+.ctainner .eyebrow,
+.ctainner h2,
+.ctainner p,
+.ctainner .btn {
+  color: #111;
+}
+
+.btn-dark,
+.btn-lime,
+.floatingcall,
+.navcta {
+  color: #111;
+  background: #d4af62;
+}
+
+.btn-dark:hover,
+.btn-lime:hover {
+  color: #111;
+  background: #e5c779;
+}
+
+.locationcard {
+  color: #f3ead4;
+  background: #151515;
+  border-color: #393326;
+}
+
+.locationcard p,
+.locationhead p,
+.featuregrid p,
+.footergrid p,
+.footergrid > div:not(:first-child) > a,
+.footbrand p {
+  color: #c4baa5;
+}
+
+.footergrid p svg,
+.locationcard a,
+.copyright span:last-child a:hover,
+.brand.light small {
+  color: #e2c47e;
+}
+
+.copyright {
+  color: #a99f89;
+  border-color: #393326;
+}
+
+.social a {
+  border-color: #685735;
+}
+
+.floatingcall {
+  box-shadow: 0 5px 20px #0009;
+}
+
+.hero h1,
+.pagehero h1,
+.aboutcopy h2,
+.sectionhead h2,
+.featuregrid h2,
+.locationhead h2,
+.ctainner h2,
+.detailgrid h2,
+.contactgrid h2,
+.appointmentgrid h2,
+.faqitem button,
+.article h2,
+.article h3,
+.treatmentcard h3,
+.processcard h3,
+.doctorcard h3,
+.blogbody h3,
+.locationcard h3,
+.appointmentform label,
+.formhead h3,
+.success h3,
+.advitem h3,
+.signature b,
+.herofoot b {
+  color: #f0d48d;
+}
+
+.herocopy > p,
+.aboutcopy p,
+.sectionhead p,
+.detailgrid p,
+.contactgrid p,
+.appointmentgrid p,
+.pagehero > div > p,
+.article p,
+.treatmentcard p,
+.processcard p,
+.advitem p,
+.doctorcard p,
+.blogbody p,
+.locationcard p,
+.contactitem small,
+.appointmentnote span,
+.formhead p,
+.formdisclaimer,
+.faqitem p,
+.promisecard p,
+.success p {
+  color: #b7ad98;
+}
+
+.herofoot,
+.advitem,
+.faqitem,
+.contactitem {
+  border-color: #393326;
+}
+
+.appointmentform input,
+.appointmentform select {
+  color: #f3ead4;
+  background: #0e0e0e;
+  border-color: #393326;
+}
+
+.appointmentform input:focus,
+.appointmentform select:focus {
+  border-color: #d4af62;
+}
+
+.floatingcall:hover {
+  background: #e5c779;
+}
+
+::selection {
+  color: #111;
+  background: #d4af62;
+}
+
+@media (max-width: 700px) {
+  .brand-logo {
+    display: block;
+    width: min(205px, calc(100vw - 100px));
+    height: auto;
+    max-height: 62px;
+    object-fit: contain;
+  }
+
+  .navwrap {
+    gap: 12px;
+  }
+
+  .nav {
+    width: 100%;
+    max-height: calc(100dvh - 106px);
+    overflow-y: auto;
+  }
+
+  .topinner {
+    min-height: 36px;
+    height: auto;
+    gap: 8px;
+    padding-block: 6px;
+  }
+
+  .topinner > span {
+    flex-wrap: wrap;
+    row-gap: 3px;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 10.5vw, 49px);
+    overflow-wrap: anywhere;
+  }
+
+  .herocopy,
+  .aboutcopy,
+  .sectionhead,
+  .detailgrid,
+  .appointmentgrid,
+  .contactgrid {
+    min-width: 0;
+  }
+
+  .aboutcopy > p,
+  .herocopy > p,
+  .article p,
+  .reviewcard > p,
+  .locationcard p {
+    overflow-wrap: anywhere;
+  }
+
+  .appointmentchoices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .appointmentchoices .locationcard {
+    width: 100%;
+  }
+
+  .appointmentchoices .locationcard > a {
+    flex-wrap: wrap;
+  }
+
+  .footergrid {
+    min-width: 0;
+  }
+
+  .nav {
+    background: #0b0b0b;
+  }
+
+  .dropdown {
+    background: #15130f;
+  }
+}
+
+.brand-logo {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  max-height: 74px;
+  object-fit: contain;
+}
+
+.appointmentchoices {
+  grid-template-columns: minmax(0, 600px);
+}
+
+@media (max-width: 390px) {
+  .brand-logo {
+    width: min(170px, calc(100vw - 100px));
+    max-height: 54px;
+  }
+
+  .topinner {
+    font-size: 9px;
+  }
+
+  .heroimage {
+    margin-inline: 8px;
+  }
+
+  .footergrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footbrand {
+    grid-column: auto;
+  }
+}
+
+:root {
+  --green: #f2b927;
+  --lime: #f2b927;
+}
+
+.topinner,
+.topinner a,
+.topbook,
+.featuregrid .eyebrow,
+.locationhead .eyebrow,
+.locationcard .locno,
+.footer h4,
+.brand.light small {
+  color: #f4c542;
+}
+
+.brand,
+.nav > a:not(.btn),
+.navdrop > button,
+.mobiletoggle,
+.aboutcopy h2,
+.sectionhead h2,
+.featuregrid h2,
+.locationhead h2,
+.ctainner h2,
+.detailgrid h2,
+.contactgrid h2,
+.appointmentgrid h2,
+.hero h1,
+.pagehero h1,
+.faqitem button,
+.article h2,
+.article h3,
+.treatmentcard h3,
+.processcard h3,
+.doctorcard h3,
+.blogbody h3,
+.locationcard h3,
+.appointmentform label,
+.formhead h3,
+.success h3,
+.advitem h3,
+.signature b,
+.herofoot b {
+  color: #ffda70;
+}
+
+.nav > a.active,
+.nav > a:hover,
+.navdrop > button:hover,
+.eyebrow,
+.hero h1 em,
+.aboutcopy h2 em,
+.featuregrid h2 em,
+.locationhead h2 em,
+.ctainner h2 em,
+.detailgrid h2 em,
+.textlink,
+.underlink,
+.trustgrid b,
+.treatmenticon,
+.cardlink,
+.advitem > svg,
+.checklist svg,
+.contactitem > svg,
+.appointmentnote > svg,
+.promisecard svg,
+.breadcrumbs a,
+.faqitem button span:last-child,
+.success > svg,
+.rating span,
+.stars,
+.verticalnote {
+  color: #f2b927;
+}
+
+.eyebrow span,
+.sigline {
+  background: #f2b927;
+}
+
+.underlink {
+  border-color: #d49a12;
+}
+
+.roundstamp,
+.advquote,
+.ctasection,
+.imagecaption,
+.btn-dark,
+.btn-lime,
+.floatingcall,
+.navcta,
+::selection {
+  color: #111;
+  background: #f2b927;
+}
+
+.btn-dark:hover,
+.btn-lime:hover,
+.floatingcall:hover {
+  background: #ffd45a;
+}
+
+.blogimg:before {
+  background: linear-gradient(140deg, #a77710, #ffd45a);
+}
+
+.blogimg2:before {
+  background: linear-gradient(140deg, #f0bd38, #8a6413);
+}
+
+.blogimg3:before {
+  background: linear-gradient(140deg, #ffdb70, #b8860b);
+}
+
+.treatmentcard:hover,
+.appointmentform input:focus,
+.appointmentform select:focus {
+  border-color: #f2b927;
+}
+
+:root {
+  --green: #a88a64;
+  --lime: #a88a64;
+}
+
+.topinner,
+.topinner a,
+.topbook,
+.featuregrid .eyebrow,
+.locationhead .eyebrow,
+.locationcard .locno,
+.footer h4,
+.brand.light small {
+  color: #b6976e;
+}
+
+.brand,
+.nav > a:not(.btn),
+.navdrop > button,
+.mobiletoggle,
+.aboutcopy h2,
+.sectionhead h2,
+.featuregrid h2,
+.locationhead h2,
+.ctainner h2,
+.detailgrid h2,
+.contactgrid h2,
+.appointmentgrid h2,
+.hero h1,
+.pagehero h1,
+.faqitem button,
+.article h2,
+.article h3,
+.treatmentcard h3,
+.processcard h3,
+.doctorcard h3,
+.blogbody h3,
+.locationcard h3,
+.appointmentform label,
+.formhead h3,
+.success h3,
+.advitem h3,
+.signature b,
+.herofoot b {
+  color: #c0a27a;
+}
+
+.nav > a.active,
+.nav > a:hover,
+.navdrop > button:hover,
+.eyebrow,
+.hero h1 em,
+.aboutcopy h2 em,
+.featuregrid h2 em,
+.locationhead h2 em,
+.ctainner h2 em,
+.detailgrid h2 em,
+.textlink,
+.underlink,
+.trustgrid b,
+.treatmenticon,
+.cardlink,
+.advitem > svg,
+.checklist svg,
+.contactitem > svg,
+.appointmentnote > svg,
+.promisecard svg,
+.breadcrumbs a,
+.faqitem button span:last-child,
+.success > svg,
+.rating span,
+.stars,
+.verticalnote {
+  color: #a88a64;
+}
+
+.eyebrow span,
+.sigline {
+  background: #a88a64;
+}
+
+.underlink {
+  border-color: #80694e;
+}
+
+.roundstamp,
+.advquote,
+.ctasection,
+.imagecaption,
+.btn-dark,
+.btn-lime,
+.floatingcall,
+.navcta,
+::selection {
+  color: #111;
+  background: #a88a64;
+}
+
+.btn-dark:hover,
+.btn-lime:hover,
+.floatingcall:hover {
+  background: #b89a74;
+}
+
+.blogimg:before {
+  background: linear-gradient(140deg, #756044, #ae906b);
+}
+
+.blogimg2:before {
+  background: linear-gradient(140deg, #a88a64, #5d4b37);
+}
+
+.blogimg3:before {
+  background: linear-gradient(140deg, #c0a27a, #7d6548);
+}
+
+.treatmentcard:hover,
+.appointmentform input:focus,
+.appointmentform select:focus {
+  border-color: #a88a64;
+}
+
+:root {
+  --gold: #be9667;
+  --green: #be9667;
+  --lime: #be9667;
+}
+
+.topinner,
+.topinner a,
+.topbook,
+.featuregrid .eyebrow,
+.locationhead .eyebrow,
+.locationcard .locno,
+.footer h4,
+.brand.light small,
+.brand,
+.nav > a.active,
+.nav > a:hover,
+.navdrop > button:hover,
+.eyebrow,
+.hero h1 em,
+.aboutcopy h2 em,
+.featuregrid h2 em,
+.locationhead h2 em,
+.ctainner h2 em,
+.detailgrid h2 em,
+.textlink,
+.underlink,
+.trustgrid b,
+.treatmenticon,
+.cardlink,
+.advitem > svg,
+.checklist svg,
+.contactitem > svg,
+.appointmentnote > svg,
+.promisecard svg,
+.breadcrumbs a,
+.faqitem button span:last-child,
+.success > svg,
+.rating span,
+.stars,
+.verticalnote,
+.footergrid p svg,
+.locationcard a,
+.copyright span:last-child a:hover {
+  color: #be9667;
+}
+
+.brand,
+.nav > a:not(.btn),
+.navdrop > button,
+.mobiletoggle,
+.aboutcopy h2,
+.sectionhead h2,
+.featuregrid h2,
+.locationhead h2,
+.ctainner h2,
+.detailgrid h2,
+.contactgrid h2,
+.appointmentgrid h2,
+.hero h1,
+.pagehero h1,
+.faqitem button,
+.article h2,
+.article h3,
+.treatmentcard h3,
+.processcard h3,
+.doctorcard h3,
+.blogbody h3,
+.locationcard h3,
+.appointmentform label,
+.formhead h3,
+.success h3,
+.advitem h3,
+.signature b,
+.herofoot b {
+  color: #be9667;
+}
+
+.eyebrow span,
+.sigline {
+  background: #be9667;
+}
+
+.underlink {
+  border-color: #be9667;
+}
+
+.roundstamp,
+.advquote,
+.ctasection,
+.imagecaption,
+.btn-dark,
+.btn-lime,
+.floatingcall,
+.navcta,
+::selection {
+  color: #111;
+  background: #be9667;
+}
+
+.btn-dark:hover,
+.btn-lime:hover,
+.floatingcall:hover {
+  background: #c9a77f;
+}
+
+.treatmentcard:hover,
+.appointmentform input:focus,
+.appointmentform select:focus {
+  border-color: #be9667;
+}
+
+.blogimg:before {
+  background: linear-gradient(140deg, #826849, #be9667);
+}
+
+.blogimg2:before {
+  background: linear-gradient(140deg, #be9667, #66533d);
+}
+
+.blogimg3:before {
+  background: linear-gradient(140deg, #d0b38b, #be9667);
+}
+
+@media (max-width: 700px) {
+  .brand-logo {
+    width: min(205px, calc(100vw - 100px));
+    max-height: 62px;
+  }
+}
+
+@media (max-width: 390px) {
+  .brand-logo {
+    width: min(170px, calc(100vw - 100px));
+    max-height: 54px;
+  }
+}
